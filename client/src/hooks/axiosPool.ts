@@ -2,11 +2,12 @@
 // src/api.ts
 import axios from "axios";
 import toast from "react-hot-toast";
+const apiUrl = process.env.REACT_APP_API_URL;
 
 // Create an Axios instance
 const api = axios.create({
   // baseURL: "https://conference-be-production.up.railway.app/api/v1",
-  baseURL: "http://localhost:8080/api/v1",
+  baseURL: apiUrl,
   headers: {
     "Content-Type": "application/json",
   },
